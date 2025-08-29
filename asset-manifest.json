@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/prithikalambore/portfolio.git/static/css/main.18d3696e.css",
-    "main.js": "/prithikalambore/portfolio.git/static/js/main.6752caef.js",
-    "index.html": "/prithikalambore/portfolio.git/index.html",
-    "main.18d3696e.css.map": "/prithikalambore/portfolio.git/static/css/main.18d3696e.css.map",
-    "main.6752caef.js.map": "/prithikalambore/portfolio.git/static/js/main.6752caef.js.map"
+    "main.css": "/portfolio/static/css/main.18d3696e.css",
+    "main.js": "/portfolio/static/js/main.6752caef.js",
+    "index.html": "/portfolio/index.html",
+    "main.18d3696e.css.map": "/portfolio/static/css/main.18d3696e.css.map",
+    "main.6752caef.js.map": "/portfolio/static/js/main.6752caef.js.map"
   },
   "entrypoints": [
     "static/css/main.18d3696e.css",
