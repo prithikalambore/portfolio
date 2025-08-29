@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/prithikalambore/portfolio.git/static/css/main.18d3696e.css",
+    "main.js": "/prithikalambore/portfolio.git/static/js/main.6752caef.js",
+    "index.html": "/prithikalambore/portfolio.git/index.html",
+    "main.18d3696e.css.map": "/prithikalambore/portfolio.git/static/css/main.18d3696e.css.map",
+    "main.6752caef.js.map": "/prithikalambore/portfolio.git/static/js/main.6752caef.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.18d3696e.css",
+    "static/js/main.6752caef.js"
+  ]
+}
